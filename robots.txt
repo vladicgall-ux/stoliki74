@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://vladicgall-ux.github.io/stoliki74/sitemap.xml
